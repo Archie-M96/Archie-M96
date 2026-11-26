@@ -5,7 +5,7 @@ I am an Information Technology graduate candidate (**DipIT, NQF Level 6** — **
 
 I am currently completing my **Work-Integrated Learning (WIL)** in Cloud & Security Engineering at **Binary Bit Technology**, focusing on cloud infrastructure hardening, DevSecOps CI/CD security gates, and **POPIA Condition 7** technical safeguards across active software builds and SME environments.
 
-🌐 **Live Security Portfolio & Engagement Tracker:** [archie.magoro://sec](https://main.d1sfmrq3ztbkf.amplifyapp.com)
+🌐 **Live Security Portfolio & Engagement Tracker:** [archie.magoro://sec](https://main.d1sfnmrq3ztbkf.amplifyapp.com)
 
 ---
 
@@ -20,7 +20,7 @@ I am currently completing my **Work-Integrated Learning (WIL)** in Cloud & Secur
 ---
 
 #### 📂 Featured Engineering & Security Projects
-- **[Cloud Security & POPIA Engagement Tracker (`archie.magoro://sec`)](https://main.d1sfmrq3ztbkf.amplifyapp.com):** Static Astro/TypeScript security tracker hosted on AWS Amplify, enforcing NDA/POPIA anonymization via Zod schemas and automated GitLeaks CI/CD secret scanning.
+- **[Cloud Security & POPIA Engagement Tracker (`archie.magoro://sec`)](https://main.d1sfnmrq3ztbkf.amplifyapp.com):** Static Astro/TypeScript security tracker hosted on AWS Amplify, enforcing NDA/POPIA anonymization via Zod schemas and automated GitLeaks CI/CD secret scanning.
 - **Enterprise Serverless Fintech Vault & Automated Compliance Monitor:** Zero-trust AWS architecture (`Terraform`, `KMS` CMK envelope encryption, `S3` Gateway VPC Endpoints, `Cognito` MFA) paired with an event-driven `Python (boto3)` & `EventBridge` compliance scanner and `Checkov`/`GitLeaks` CI/CD security gates.
 - **Multi-Tier Application Security & Penetration Testing Audit:** Executed a 33-hour, 4-phase security assessment across an 8-level target environment (web APIs, cryptography, privilege escalation, network mapping) and authored an 11-page remediation report aligned with **NIST SP 800-115** and **CWE** standards.
 - **Smart Campus IoT Safety & Environmental Platform:** Edge-to-cloud telemetry platform (`ESP32`, `C/C++`, `AWS IoT Core`, `DynamoDB`, `React`) secured with device-segregated **X.509 Mutual TLS (mTLS)**, least-privilege IAM routing, and zero client-side credential exposure.
@@ -29,7 +29,7 @@ I am currently completing my **Work-Integrated Learning (WIL)** in Cloud & Secur
 ---
 
 #### 📫 Connect with me
-- 🌐 **Portfolio:** [main.d1sfmrq3ztbkf.amplifyapp.com](https://main.d1sfmrq3ztbkf.amplifyapp.com)
+- 🌐 **Portfolio:** [main.d1sfnmrq3ztbkf.amplifyapp.com](https://main.d1sfnmrq3ztbkf.amplifyapp.com)
 - 💼 **LinkedIn:** [linkedin.com/in/archie-magoro-8a4260410](https://www.linkedin.com/in/archie-magoro-8a4260410)
 - ✉️ **Email:** acmagoro@protonmail.com
 - 📍 **Location:** Pretoria, South Africa
